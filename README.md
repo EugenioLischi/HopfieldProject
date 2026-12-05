@@ -3,6 +3,7 @@ Réseau de neurones de Hopfield
 Auteurs  : Marta Corradini, Giovanni Ferrera Presti, Eugenio Lischi
 Date : 20 août 2025
 1. Introduction
+
 Ce projet développe un réseau de neurones de type Hopfield destiné à mémoriser et à reconnaître des motifs binaires (patterns). Son fonctionnement repose sur la mémoire associative caractéristique de ce modèle, qui permet au réseau d'associer une image légèrement dégradée à l'un des motifs utilisés pendant l'entraînement. Il s'agit d'un processus itératif au cours duquel le réseau converge vers un état stable, c'est-à-dire vers un minimum de la fonction d'énergie. Cette fonction est une grandeur mathématique qui mesure la « stabilité » de l'état du réseau. Chaque mise à jour des neurones diminue l'énergie, ou la laisse inchangée, afin de faire converger le système vers des minima d'énergie représentant les motifs mémorisés.
 
 Le programme fonctionne en trois étapes principales :
@@ -23,10 +24,13 @@ Le projet utilise CMake pour la compilation. Voici les étapes décrites dans le
    cmake -S . -B build -G "Ninja Multi-Config"
 3. Compiler :
    cmake --build build --config Debug
+
    cmake --build build --config Debug --target test
+
    cmake --build build --config Release
+
    cmake --build build --config Debug --target test
-4. Exécuter le programme :
+5. Exécuter le programme :
    ./build/Debug/network
 Un dossier images/ a été créé à la racine du projet. Il contient toutes les images nécessaires au programme.
 
